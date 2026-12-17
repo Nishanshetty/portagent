@@ -1,5 +1,6 @@
 {
   "name": "portagent",
+  "description": "Open-source, 100% client-side portability layer for migrating AI agent projects across platforms via the Universal Agent Project (UAP v1.0.0) intermediate format.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
