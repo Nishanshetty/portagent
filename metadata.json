@@ -1,0 +1,6 @@
+{
+  "name": "ProjectBridge",
+  "description": "Open-source, 100% client-side portability layer for migrating AI agent projects across platforms via a canonical intermediate format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
